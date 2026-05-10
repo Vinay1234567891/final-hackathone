@@ -34,6 +34,7 @@ body {
 .hub-card h3 {
     margin-top: 0;
     color: #007bff;
+    font-size: 1.2em;
 }
 
 /* The grey background of the loading bar */
