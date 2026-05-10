@@ -13,5 +13,4 @@ setInterval(() => {
     
     // Update the screen
     updateHub(randomHub, randomCrates);
-    
 }, 8000); // 8000 milliseconds = updates every 8 seconds
